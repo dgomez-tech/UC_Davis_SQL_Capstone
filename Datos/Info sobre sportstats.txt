@@ -1,0 +1,1 @@
+SportsStats es una empresa de análisis deportivo que se asocia con los informativos locales y los entrenadores personales de élite para proporcionar insights "interesantes" que ayuden a sus socios. Los insights podrían ser patrones/tendencias que destaquen ciertos grupos/eventos/países, etc. con el fin de desarrollar una noticia o descubrir insights clave sobre salud.
